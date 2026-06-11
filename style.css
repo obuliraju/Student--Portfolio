@@ -1,0 +1,193 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:#eaf4ff;
+    color:#333;
+    padding:20px;
+}
+
+/* Main Title */
+h1{
+    text-align:center;
+    background:linear-gradient(to right,#2193b0,#6dd5ed);
+    color:white;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:25px;
+}
+
+/* All Sections */
+div{
+    background:white;
+    padding:25px;
+    margin:20px auto;
+    max-width:1000px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+div:hover{
+    transform:translateY(-4px);
+}
+
+/* Headings */
+h2,h3{
+    color:#0f4c81;
+    margin-bottom:15px;
+    padding-bottom:5px;
+    border-bottom:3px solid #6dd5ed;
+}
+
+/* Image */
+img{
+    display:block;
+    margin:15px auto;
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    border:5px solid #2193b0;
+}
+
+/* Paragraph */
+p{
+    line-height:1.8;
+}
+
+/* Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:10px;
+}
+
+th{
+    background:#2193b0;
+    color:white;
+}
+
+th,td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+tr:nth-child(even){
+    background:#f2f9ff;
+}
+
+tr:hover{
+    background:#dff3ff;
+}
+
+/* Skills List */
+ul li{
+    background:#f2f9ff;
+    margin:8px 0;
+    padding:10px;
+    border-left:4px solid #2193b0;
+    border-radius:5px;
+}
+
+/* Projects List */
+ol li{
+    background:#fff7ed;
+    margin:8px 0;
+    padding:10px;
+    border-left:4px solid orange;
+    border-radius:5px;
+}
+
+/* Form */
+label{
+    font-weight:bold;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+input:focus,
+textarea:focus,
+select:focus{
+    border-color:#2193b0;
+    outline:none;
+}
+
+/* Buttons */
+button{
+    background:#2193b0;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0f4c81;
+}
+
+/* Links */
+a{
+    color:#2193b0;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+a:hover{
+    color:#0f4c81;
+    text-decoration:underline;
+}
+
+/* Formatting Tags */
+mark{
+    background:yellow;
+    padding:3px;
+}
+
+strong{
+    color:#0f4c81;
+}
+
+del{
+    color:red;
+}
+
+ins{
+    color:green;
+    text-decoration:none;
+}
+
+/* Footer */
+p[align="center"]{
+    text-align:center;
+    background:#0f4c81;
+    color:white;
+    padding:15px;
+    border-radius:8px;
+}
+
+/* Horizontal Line */
+hr{
+    border:none;
+    height:2px;
+    background:#bcdffb;
+    margin:20px auto;
+    max-width:1000px;
+}
+
